@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#132b3a">
+<title>JLPT N4 • LMS Bài 26–28</title>
+<style>
+:root{--bg:#f3f6f7;--panel:#fff;--ink:#172b3a;--muted:#71818d;--line:#e4eaed;--teal:#087e78;--teal2:#e4f5f2;--gold:#f0b94d;--goldbg:#fff6df;--red:#c45454;--green:#23845f;--shadow:0 12px 35px rgba(26,52,66,.07);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",Arial,"Yu Gothic",Meiryo,sans-serif;line-height:1.5}
+button,input{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}.sidebar{background:#132b3a;color:#eaf2f4;padding:24px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:24px}.brand{display:flex;align-items:center;gap:12px;padding:3px 10px}.brand-mark{width:42px;height:42px;border-radius:14px;background:#e8b851;color:#182d3a;display:grid;place-items:center;font-weight:900;font-size:19px}.brand strong{display:block;font-size:15px;letter-spacing:.3px}.brand small{color:#a9bdc5}.nav-label{color:#8fa8b2;text-transform:uppercase;letter-spacing:1.3px;font-size:10px;padding:0 12px;margin-bottom:-12px}.nav{display:grid;gap:7px}.nav button{border:0;background:transparent;color:#c6d5da;padding:12px 13px;text-align:left;border-radius:12px;display:flex;align-items:center;gap:12px;font-weight:600}.nav button:hover,.nav button.active{background:#244554;color:#fff}.nav .ico{width:22px;text-align:center;font-size:17px}.side-note{margin-top:auto;background:#1d3a49;border:1px solid #345564;border-radius:15px;padding:14px;color:#c2d3d9;font-size:12px}.side-note b{color:#fff;display:block;margin-bottom:4px}.main{min-width:0}.topbar{height:auto;min-height:72px;gap:10px;flex-wrap:wrap;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px;position:sticky;top:0;z-index:10}.crumb{font-size:13px;color:var(--muted)}.crumb b{color:var(--ink)}.top-right{display:flex;align-items:center;gap:12px}.pill{background:var(--teal2);color:var(--teal);padding:7px 11px;border-radius:30px;font-size:12px;font-weight:800}.avatar{height:34px;width:34px;display:grid;place-items:center;border-radius:50%;background:#e7edf0;color:#38515d;font-weight:800}.lesson-switch{display:flex;align-items:center;gap:7px}.lesson-btn{border:1px solid var(--line);background:#fff;color:#526771;border-radius:10px;padding:8px 11px;font-size:12px;font-weight:800}.lesson-btn.active{background:var(--teal);border-color:var(--teal);color:#fff}.content{max-width:1280px;margin:0 auto;padding:30px 34px 60px}.page{display:none}.page.active{display:block}.eyebrow{color:var(--teal);font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:1.5px}.page-title{font-size:30px;letter-spacing:-.7px;margin:5px 0 7px}.page-desc{margin:0;color:var(--muted);max-width:760px;font-size:14px}.hero{border-radius:24px;background:linear-gradient(120deg,#143545,#1d5960);color:white;padding:30px 32px;display:flex;justify-content:space-between;align-items:center;gap:25px;overflow:hidden;position:relative;box-shadow:var(--shadow)}.hero:after{content:"日本語";position:absolute;right:30px;bottom:-50px;font-family:serif;font-size:145px;font-weight:800;color:rgba(255,255,255,.06);pointer-events:none}.hero h1{font-size:30px;line-height:1.2;margin:8px 0 10px;max-width:610px}.hero p{color:#c7dde0;margin:0;max-width:600px;font-size:14px}.hero .hero-tag{color:#f5d68e;font-size:11px;font-weight:900;letter-spacing:1.5px}.hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:11px;padding:11px 16px;font-weight:800;font-size:13px;transition:.18s}.btn:hover{transform:translateY(-1px)}.btn-primary{background:var(--teal);color:white}.btn-light{background:#fff;color:#173746}.btn-ghost{background:#eef3f4;color:#35505d}.btn-outline{background:white;border:1px solid var(--line);color:var(--ink)}.hero .btn-primary{background:#f2c568;color:#203642}.hero .btn-light{background:rgba(255,255,255,.13);color:white;border:1px solid rgba(255,255,255,.2)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px 18px;box-shadow:0 3px 12px rgba(25,55,68,.025)}.stat-label{font-size:12px;color:var(--muted)}.stat-value{font-size:25px;font-weight:900;margin:5px 0 1px;letter-spacing:-.6px}.stat-foot{font-size:11px;color:#91a0a8}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:28px 0 13px}.section-head h2{font-size:18px;margin:0}.section-head p{font-size:12px;color:var(--muted);margin:3px 0 0}.module-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.module{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px;box-shadow:0 3px 12px rgba(25,55,68,.025);cursor:pointer;transition:.2s}.module:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.module-ico{height:39px;width:39px;display:grid;place-items:center;background:var(--teal2);border-radius:12px;font-size:19px}.module h3{font-size:14px;margin:12px 0 4px}.module p{font-size:12px;color:var(--muted);margin:0;min-height:36px}.module small{display:block;color:var(--teal);font-weight:800;margin-top:12px}.notice{padding:14px 16px;background:#fff8e8;border:1px solid #f4e5bb;border-radius:14px;color:#765b23;font-size:12px;margin-top:18px}.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:22px 0 15px}.search{background:white;border:1px solid var(--line);border-radius:11px;padding:11px 13px;min-width:230px;outline:none;color:var(--ink)}.search:focus{border-color:var(--teal);box-shadow:0 0 0 3px #dff1ee}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:white;color:#60727b;padding:8px 11px;border-radius:30px;font-size:11px;font-weight:800}.filter.active{background:var(--teal);color:white;border-color:var(--teal)}.vocab-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,.7fr);gap:16px;align-items:start}.vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.vocab{background:white;border:1px solid var(--line);border-radius:14px;padding:13px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}.vocab .jp{font-size:20px;font-weight:800}.vocab .reading{font-size:11px;color:var(--muted);margin-top:1px}.vocab .meaning{font-size:12px;color:#405761;margin-top:5px}.vocab .tag{font-size:9px;background:#f0f3f4;color:#62747b;padding:4px 7px;border-radius:20px;white-space:nowrap;align-self:flex-start}.star{border:0;background:transparent;color:#aab6bb;font-size:17px;padding:4px}.star.done{color:#d99a22}.flash-wrap{position:sticky;top:92px}.flashcard{background:linear-gradient(145deg,#fff,#f5faf9);border:1px solid #dcebe8;border-radius:20px;padding:21px;min-height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:var(--shadow)}.flashcard .jp{font-size:35px;font-weight:900;margin:8px}.flashcard .reading{color:var(--teal);font-size:13px}.flashcard .meaning{margin-top:16px;font-size:16px;font-weight:700}.flashcard .hint{font-size:11px;color:var(--muted);margin-top:4px}.flash-controls{display:flex;justify-content:center;gap:8px;margin:12px 0}.counter{font-size:11px;color:var(--muted);text-align:center}.progress-track{height:7px;background:#e9eff0;border-radius:20px;overflow:hidden;margin-top:8px}.progress-fill{height:100%;background:var(--teal);border-radius:20px;width:0;transition:.25s}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 4px 15px rgba(25,55,68,.03)}.pattern-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:20px}.pattern{padding:17px;border:1px solid var(--line);border-radius:15px;background:white}.pattern .formula{font-size:21px;font-weight:900;color:#174d53;margin:4px 0 8px}.pattern p{margin:5px 0;color:#51646d;font-size:13px}.pattern .example{background:#f4f8f8;padding:10px 12px;border-radius:10px;margin-top:10px;font-size:13px}.pattern .example b{color:var(--teal)}.quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:16px;margin-top:20px;align-items:start}.question-card{padding:25px}.question-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.question{font-size:23px;font-weight:800;line-height:1.6;margin:22px 0 8px}.question-sub{color:var(--muted);font-size:12px;margin-bottom:18px}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.answer{border:1px solid var(--line);background:#fff;border-radius:12px;padding:13px;text-align:left;font-size:14px;color:var(--ink);font-weight:700;display:flex;gap:10px;align-items:center;min-height:54px}.answer .letter{width:25px;height:25px;border-radius:8px;display:grid;place-items:center;background:#f0f4f5;color:#60747e;font-size:11px;flex-shrink:0}.answer:hover{border-color:#8abdb6;background:#f7fcfb}.answer.selected{border-color:var(--teal);background:#e9f6f3}.answer.correct{border-color:#56a985;background:#eaf7f0}.answer.wrong{border-color:#d88989;background:#fff0f0}.feedback{margin-top:15px;border-radius:12px;padding:12px 14px;font-size:13px;display:none}.feedback.show{display:block}.feedback.ok{background:#eaf7f0;color:#216b4d}.feedback.no{background:#fff0f0;color:#934343}.quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:20px}.quiz-side{display:grid;gap:12px}.quiz-side .panel h3{margin:0 0 8px;font-size:14px}.quiz-side .big{font-size:28px;font-weight:900}.quiz-side p{font-size:12px;color:var(--muted);margin:2px 0}.kanji-layout{display:grid;grid-template-columns:330px minmax(0,1fr);gap:16px;margin-top:20px}.kanji-list{display:flex;flex-wrap:wrap;gap:7px;max-height:490px;overflow:auto;padding:3px}.kanji-chip{width:43px;height:43px;border:1px solid var(--line);border-radius:10px;background:white;font-size:21px;font-weight:700;color:#2e4854}.kanji-chip.active{background:var(--teal);color:white;border-color:var(--teal)}.kanji-head{display:flex;gap:15px;align-items:center}.kanji-big{font-size:55px;font-weight:900;line-height:1}.kanji-meta{font-size:13px;color:var(--muted)}.kanji-meta b{color:var(--ink);display:block;font-size:15px}.write-area{display:grid;grid-template-columns:minmax(220px,1fr) minmax(180px,.7fr);gap:16px;margin-top:18px}.canvas-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px}.canvas-box canvas{width:100%;height:285px;display:block;touch-action:none;cursor:crosshair;background-color:#fff;background-image:linear-gradient(to right,transparent calc(50% - .5px),#e8eded 50%,transparent calc(50% + .5px)),linear-gradient(to bottom,transparent calc(50% - .5px),#e8eded 50%,transparent calc(50% + .5px));border:1px solid #edf0f1;border-radius:9px}.write-side{display:flex;flex-direction:column;gap:10px}.hint-box{background:#f6f8f9;border-radius:12px;padding:13px;font-size:12px;color:#5b6f78}.hint-box strong{display:block;font-size:13px;color:var(--ink);margin-bottom:5px}.kanji-group{font-size:11px;color:var(--muted);margin:14px 0 7px;font-weight:800;text-transform:uppercase;letter-spacing:1px}.footer-note{color:#95a3aa;font-size:11px;text-align:center;margin-top:30px}.empty{padding:25px;text-align:center;color:var(--muted);background:white;border:1px dashed var(--line);border-radius:14px;grid-column:1/-1}.mobile-nav{display:none}
+@media(max-width:1050px){.module-grid{grid-template-columns:repeat(2,1fr)}.vocab-layout{grid-template-columns:1fr}.flash-wrap{position:static}.quiz-layout{grid-template-columns:1fr}.quiz-side{grid-template-columns:repeat(3,1fr)}.kanji-layout{grid-template-columns:1fr}.kanji-list{max-height:190px}.write-area{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.app{display:block}.sidebar{display:none}.topbar{height:60px;padding:0 16px}.content{padding:20px 15px 90px}.hero{padding:23px 20px}.hero h1{font-size:25px}.hero:after{font-size:90px;right:10px}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.stat{padding:13px}.stat-value{font-size:22px}.module-grid{gap:9px}.module{padding:13px}.module p{min-height:52px}.page-title{font-size:25px}.pattern-grid{grid-template-columns:1fr}.vocab-grid{grid-template-columns:1fr}.answers{grid-template-columns:1fr}.quiz-side{grid-template-columns:1fr 1fr}.write-area{grid-template-columns:1fr}.question{font-size:20px}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);z-index:20;justify-content:space-around;padding:7px 4px calc(7px + env(safe-area-inset-bottom))}.mobile-nav button{border:0;background:none;color:#71818d;font-size:10px;display:grid;gap:2px;justify-items:center;padding:5px 8px}.mobile-nav button span{font-size:18px}.mobile-nav button.active{color:var(--teal);font-weight:900}.toolbar{align-items:stretch}.search{width:100%}.filters{overflow:auto;flex-wrap:nowrap;padding-bottom:4px}.filter{white-space:nowrap}.quiz-actions{flex-wrap:wrap}.quiz-actions button{flex:1}.top-right .pill{display:none}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">日</div><div><strong>JAPANESE LMS</strong><small>JLPT N4 • Study room</small></div></div>
+  <div class="nav-label">Không gian học tập</div>
+  <nav class="nav">
+    <button class="active" data-page="home"><span class="ico">⌂</span>Tổng quan</button>
+    <button data-page="vocab"><span class="ico">あ</span>Từ vựng</button>
+    <button data-page="patterns"><span class="ico">文</span>Cấu trúc & cụm từ</button>
+    <button data-page="quiz"><span class="ico">✓</span>Đề luyện tập</button>
+    <button data-page="kanji"><span class="ico">書</span>Luyện viết Kanji</button>
+  </nav>
+  <div class="side-note"><b>🎯 Không gian ôn tập N4</b>Chọn Bài 26, 27 hoặc 28 ở thanh trên. Mỗi bài có từ vựng, cách kết hợp, đề 4 lựa chọn và luyện viết Kanji riêng.</div>
+</aside>
+<main class="main">
+  <header class="topbar"><div class="crumb">Lớp học của bạn　/　<b id="crumb-lesson">JLPT N4 · Bài 26</b></div><div class="top-right lesson-switch"><button class="lesson-btn active" data-lesson="26">Bài 26</button><button class="lesson-btn" data-lesson="27">Bài 27</button><button class="lesson-btn" data-lesson="28">Bài 28</button><span class="pill">● Đang học</span><div class="avatar">N4</div></div></header>
+  <div class="content">
+    <section class="page active" id="page-home">
+      <div class="hero"><div><div class="hero-tag" id="home-hero-tag">JLPT N4 · BÀI 26</div><h1>Học chắc từ vựng.<br>Viết đúng Kanji. Dùng đúng cấu trúc.</h1><p>Bài học tương tác dựa trên hai trang sách bạn gửi: học theo thẻ, ghi nhớ cụm từ, làm câu hỏi 4 lựa chọn và luyện viết chữ Hán.</p><div class="hero-actions"><button class="btn btn-primary" onclick="showPage('vocab')">Bắt đầu học từ vựng →</button><button class="btn btn-light" onclick="showPage('quiz')">Làm đề luyện tập</button></div></div></div>
+      <div class="stats">
+        <div class="stat"><div class="stat-label">Từ / cụm từ trong bài</div><div class="stat-value" id="stat-vocab">45</div><div class="stat-foot">Theo hai trang Bài 26</div></div>
+        <div class="stat"><div class="stat-label">Đã đánh dấu đã học</div><div class="stat-value" id="stat-learned">0</div><div class="stat-foot">Tiến độ từ vựng</div></div>
+        <div class="stat"><div class="stat-label">Chữ Hán luyện viết</div><div class="stat-value" id="stat-kanji">52</div><div class="stat-foot">Chạm chữ để luyện</div></div>
+        <div class="stat"><div class="stat-label">Câu đã trả lời đúng</div><div class="stat-value" id="stat-correct">0</div><div class="stat-foot">Tích lũy qua các lượt làm</div></div>
+      </div>
+      <div class="section-head"><div><h2 id="home-roadmap-title">Lộ trình học Bài 26</h2><p>Học theo trình tự để ghi nhớ cả từ và cách dùng.</p></div></div>
+      <div class="module-grid">
+        <div class="module" onclick="showPage('vocab')"><div class="module-ico">🗂️</div><h3>01 · Từ vựng</h3><p>Flashcard Nhật–Việt, cách đọc và lọc theo nhóm.</p><small>Mở bộ thẻ →</small></div>
+        <div class="module" onclick="showPage('patterns')"><div class="module-ico">🧩</div><h3>02 · Cấu trúc & cụm</h3><p>Ghi nhớ phần ～, trợ từ và cụm từ đi kèm trong sách.</p><small>Ôn cách kết hợp →</small></div>
+        <div class="module" onclick="showPage('quiz')"><div class="module-ico">📝</div><h3>03 · Đề luyện tập</h3><p>Câu khuyết từ với 4 phương án, có giải thích sau khi chọn.</p><small>Vào làm bài →</small></div>
+        <div class="module" onclick="showPage('kanji')"><div class="module-ico">✍️</div><h3>04 · Luyện viết Kanji</h3><p>Chọn chữ, xem từ mẫu và viết trực tiếp trên ô luyện.</p><small>Bắt đầu viết →</small></div>
+      </div>
+      <div class="notice" id="lesson-scope-note"><b>Phạm vi:</b> Nội dung được nhập từ các trang từ vựng bạn đã gửi. Mục “Cấu trúc & cụm từ” hệ thống hóa phần kết hợp có dấu ～, trợ từ và ví dụ gợi ra từ trang sách; không thay thế trang ngữ pháp riêng.</div>
+    </section>
+
+    <section class="page" id="page-vocab">
+      <div class="eyebrow" id="vocab-eyebrow">BÀI 26 / TỪ VỰNG</div><h1 class="page-title">Kho từ vựng</h1><p class="page-desc">Bấm vào ⭐ để đánh dấu đã học. Dùng thẻ ghi nhớ để tự kiểm tra trước khi xem nghĩa.</p>
+      <div class="toolbar"><input class="search" id="vocab-search" placeholder="Tìm tiếng Nhật, cách đọc hoặc nghĩa tiếng Việt…"><div class="filters" id="vocab-filters"></div></div>
+      <div class="vocab-layout"><div class="vocab-grid" id="vocab-grid"></div><div class="flash-wrap"><div class="flashcard" id="flashcard"><div class="eyebrow">FLASHCARD</div><div class="jp" id="flash-jp">見ます、診ます</div><div class="reading" id="flash-reading">みます</div><div class="meaning" id="flash-meaning">Chạm “Hiện nghĩa” để tự kiểm tra</div><div class="hint" id="flash-hint">Nghĩa tiếng Việt đang được ẩn</div></div><div class="flash-controls"><button class="btn btn-outline" id="flash-prev">← Trước</button><button class="btn btn-primary" id="flash-reveal">Hiện nghĩa</button><button class="btn btn-outline" id="flash-next">Tiếp →</button></div><div class="counter" id="flash-counter">Thẻ 1 / 45</div><div class="progress-track"><div class="progress-fill" id="flash-progress"></div></div></div></div>
+    </section>
+
+    <section class="page" id="page-patterns">
+      <div class="eyebrow" id="patterns-eyebrow">BÀI 26 / CÁCH KẾT HỢP</div><h1 class="page-title">Cấu trúc & cụm từ</h1><p class="page-desc">Các mẫu có dấu ～ và phần trong ngoặc vuông ở sách cho biết từ thường đi cùng thành phần nào.</p>
+      <div class="pattern-grid" id="pattern-grid"></div>
+      <div class="notice">Mẹo học: đừng chỉ học nghĩa của động từ. Hãy nhớ cả phần được đặt trong ngoặc, ví dụ <b>時間に遅れます</b>, <b>時間に間に合います</b>, <b>荷物が片づきます</b> và <b>ごみを出します</b>.</div>
+    </section>
+
+    <section class="page" id="page-quiz">
+      <div class="eyebrow" id="quiz-eyebrow">BÀI 26 / KIỂM TRA</div><h1 class="page-title">Đề luyện tập N4</h1><p class="page-desc">Chọn một đáp án đúng trong bốn lựa chọn. Sau khi kiểm tra, xem giải thích rồi chuyển câu tiếp theo.</p>
+      <div class="quiz-layout"><div class="panel question-card"><div class="question-top"><span id="q-number">CÂU 1 / 30</span><span id="q-category">TỪ VỰNG</span></div><div class="progress-track"><div class="progress-fill" id="quiz-progress"></div></div><div class="question" id="question-text">時間に（　　　）ので、急いでください。</div><div class="question-sub" id="question-sub">Chọn từ thích hợp để hoàn thành câu.</div><div class="answers" id="answers"></div><div class="feedback" id="feedback"></div><div class="quiz-actions"><button class="btn btn-outline" id="quiz-restart">Làm lại từ đầu</button><button class="btn btn-primary" id="quiz-check">Kiểm tra đáp án</button><button class="btn btn-primary" id="quiz-next" style="display:none">Câu tiếp theo →</button></div></div>
+      <div class="quiz-side"><div class="panel"><h3>Kết quả lượt này</h3><div class="big" id="quiz-score">0 / 0</div><p>Số câu trả lời đúng</p></div><div class="panel"><h3>Tiến độ đề</h3><div class="big" id="quiz-done">0%</div><p id="quiz-done-label">Chưa hoàn thành câu nào</p></div><div class="panel"><h3>Gợi ý</h3><p>Đọc cả câu trước và sau chỗ trống. Chú ý trợ từ như に, が, を và các cụm trong ngoặc vuông ở trang sách.</p></div></div></div>
+    </section>
+
+    <section class="page" id="page-kanji">
+      <div class="eyebrow" id="kanji-eyebrow">BÀI 26 / CHỮ HÁN</div><h1 class="page-title">Luyện viết Kanji</h1><p class="page-desc">Chọn một chữ Hán trong danh sách. Chữ mờ là mẫu tham khảo; viết lại bằng chuột, bút cảm ứng hoặc ngón tay trong ô bên dưới.</p>
+      <div class="kanji-layout"><div class="panel"><div class="section-head" style="margin:0 0 12px"><div><h2>Danh sách chữ</h2><p>Chọn chữ để luyện</p></div></div><div class="kanji-list" id="kanji-list"></div></div>
+      <div class="panel"><div class="kanji-head"><div class="kanji-big" id="kanji-selected">見</div><div class="kanji-meta"><b id="kanji-reading">み</b><span id="kanji-word">見ます</span><div id="kanji-meaning">xem / kiểm tra</div></div></div><div class="write-area"><div class="canvas-box"><canvas id="write-canvas" width="500" height="500" aria-label="Ô luyện viết chữ Hán"></canvas><div class="counter" style="margin-top:8px">Cố gắng viết cân đối trong ô vuông.</div></div><div class="write-side"><div class="hint-box"><strong>Chữ mẫu</strong><div id="kanji-example" style="font-size:30px;text-align:center;color:#9aabb2;padding:5px">見</div><div id="kanji-example-reading" style="text-align:center">見ます · みます</div></div><div class="hint-box"><strong>Cách luyện</strong>Quan sát chữ mẫu, viết lại nhiều lần. Dùng nút “Xóa nét” để viết lại từ đầu. Đây là ô luyện tự do, không tự chấm thứ tự nét.</div><button class="btn btn-outline" id="clear-canvas">Xóa nét</button><button class="btn btn-ghost" id="show-guide">Ẩn / hiện chữ mờ</button><button class="btn btn-outline" id="self-test">Che chữ để tự nhớ</button><button class="btn btn-primary" id="next-kanji">Chữ tiếp theo →</button></div></div></div></div>
+      <div class="notice">Danh sách chữ được tách từ các từ/cụm chữ Hán có trong hai ảnh. Một số chữ xuất hiện trong tên riêng <b>星出彰彦</b> được giữ ở cuối danh sách dưới dạng nhận diện, không phải mục từ vựng cần thuộc.</div>
+    </section>
+    <div class="footer-note" id="footer-note">JLPT N4 · Bộ học cá nhân Bài 26–28 · Tiến độ được lưu trên trình duyệt hiện tại.</div>
+  </div>
+</main>
+</div>
+<nav class="mobile-nav"><button class="active" data-page="home"><span>⌂</span>Tổng quan</button><button data-page="vocab"><span>あ</span>Từ vựng</button><button data-page="patterns"><span>文</span>Cấu trúc</button><button data-page="quiz"><span>✓</span>Đề luyện</button><button data-page="kanji"><span>書</span>Kanji</button></nav>
+<script>
+const vocab = [
+ {jp:'見ます、診ます',r:'みます',m:'kiểm tra; khám bệnh',cat:'Động từ',note:'Hai cách viết được ghi trong sách.'},
+ {jp:'探します、捜します',r:'さがします',m:'tìm, tìm kiếm',cat:'Động từ'},
+ {jp:'遅れます',r:'おくれます',m:'chậm, muộn [giờ]',cat:'Động từ',note:'時間に～'},
+ {jp:'間に合います',r:'まにあいます',m:'kịp [giờ]',cat:'Động từ',note:'時間に～'},
+ {jp:'やります',r:'やります',m:'làm',cat:'Động từ'},
+ {jp:'拾います',r:'ひろいます',m:'nhặt, lượm',cat:'Động từ'},
+ {jp:'連絡します',r:'れんらくします',m:'liên lạc',cat:'Động từ'},
+ {jp:'気分がいい',r:'きぶんがいい',m:'cảm thấy thoải mái, cảm thấy khỏe',cat:'Cảm giác'},
+ {jp:'気分が悪い',r:'きぶんがわるい',m:'cảm thấy không thoải mái, cảm thấy mệt',cat:'Cảm giác'},
+ {jp:'運動会',r:'うんどうかい',m:'hội thi thể thao',cat:'Sự kiện'},
+ {jp:'盆踊り',r:'ぼんおどり',m:'múa Bon',cat:'Sự kiện'},
+ {jp:'フリーマーケット',r:'フリーマーケット',m:'chợ đồ cũ, chợ trời',cat:'Địa điểm'},
+ {jp:'場所',r:'ばしょ',m:'địa điểm, nơi',cat:'Địa điểm'},
+ {jp:'ボランティア',r:'ボランティア',m:'tình nguyện viên',cat:'Con người'},
+ {jp:'財布',r:'さいふ',m:'ví',cat:'Đồ vật'},
+ {jp:'ごみ',r:'ごみ',m:'rác',cat:'Đồ vật'},
+ {jp:'国会議事堂',r:'こっかいぎじどう',m:'tòa nhà quốc hội',cat:'Địa điểm'},
+ {jp:'平日',r:'へいじつ',m:'ngày thường',cat:'Thời gian'},
+ {jp:'～弁',r:'～べん',m:'phương ngữ ~, tiếng ~, giọng ~',cat:'Hậu tố'},
+ {jp:'今度',r:'こんど',m:'lần tới',cat:'Thời gian'},
+ {jp:'直接',r:'ちょくせつ',m:'trực tiếp',cat:'Trạng từ'},
+ {jp:'いつでも',r:'いつでも',m:'lúc nào cũng',cat:'Từ chỉ định'},
+ {jp:'どこでも',r:'どこでも',m:'ở đâu cũng',cat:'Từ chỉ định'},
+ {jp:'だれでも',r:'だれでも',m:'ai cũng',cat:'Từ chỉ định'},
+ {jp:'なんでも（何でも）',r:'なんでも',m:'cái gì cũng',cat:'Từ chỉ định'},
+ {jp:'こんな～',r:'こんな～',m:'~ như thế này',cat:'Từ chỉ định'},
+ {jp:'そんな～',r:'そんな～',m:'~ như thế đó (gần người nghe)',cat:'Từ chỉ định'},
+ {jp:'あんな～',r:'あんな～',m:'~ như thế kia (xa cả người nói và người nghe)',cat:'Từ chỉ định'},
+ {jp:'エドヤストア',r:'エドヤストア',m:'tên một cửa hàng giả định',cat:'Ghi chú'},
+ {jp:'片づきます',r:'かたづきます',m:'được dọn dẹp ngăn nắp, gọn gàng [đồ đạc ~]',cat:'Hội thoại',note:'荷物が～'},
+ {jp:'出します',r:'だします',m:'đổ, để [rác]',cat:'Hội thoại',note:'ごみを～'},
+ {jp:'燃えるごみ',r:'もえるごみ',m:'rác cháy được',cat:'Hội thoại'},
+ {jp:'置き場',r:'おきば',m:'nơi để',cat:'Hội thoại'},
+ {jp:'横',r:'よこ',m:'bên cạnh',cat:'Hội thoại'},
+ {jp:'瓶',r:'びん',m:'chai',cat:'Hội thoại'},
+ {jp:'缶',r:'かん',m:'lon',cat:'Hội thoại'},
+ {jp:'ガス',r:'ガス',m:'ga',cat:'Hội thoại'},
+ {jp:'～会社',r:'～がいしゃ',m:'công ty ~',cat:'Hậu tố'},
+ {jp:'宇宙',r:'うちゅう',m:'vũ trụ',cat:'Đọc hiểu'},
+ {jp:'～様',r:'～さま',m:'ông/bà/ngài ~ (kính ngữ của ～さん)',cat:'Hậu tố'},
+ {jp:'宇宙船',r:'うちゅうせん',m:'tàu vũ trụ',cat:'Đọc hiểu'},
+ {jp:'怖い',r:'こわい',m:'sợ',cat:'Đọc hiểu'},
+ {jp:'宇宙ステーション',r:'うちゅうステーション',m:'trạm vũ trụ',cat:'Đọc hiểu'},
+ {jp:'違います',r:'ちがいます',m:'khác',cat:'Đọc hiểu'},
+ {jp:'宇宙飛行士',r:'うちゅうひこうし',m:'nhà du hành vũ trụ',cat:'Đọc hiểu'},
+ {jp:'星出彰彦',r:'ほしで あきひこ',m:'nhà du hành vũ trụ người Nhật Bản (ghi chú trong sách)',cat:'Ghi chú'}
+];
+const patterns = [
+ {f:'時間に + 遅れます',v:'chậm / muộn giờ',e:'会議に遅れます。',t:'Tôi đến muộn cuộc họp.',n:'Sách ghi: 遅れます [時間に～].'},
+ {f:'時間に + 間に合います',v:'kịp giờ',e:'電車に間に合います。',t:'Kịp chuyến tàu.',n:'Sách ghi: 間に合います [時間に～].'},
+ {f:'N を + 探します／捜します',v:'tìm, tìm kiếm N',e:'財布を探します。',t:'Tìm ví.',n:'Hai cách viết 探します、捜します cùng được liệt kê trong ảnh.'},
+ {f:'N を + 拾います',v:'nhặt / lượm N',e:'ごみを拾います。',t:'Nhặt rác.',n:'拾います được ghi nghĩa nhặt, lượm.'},
+ {f:'N に + 連絡します',v:'liên lạc với N',e:'会社に連絡します。',t:'Liên lạc với công ty.',n:'Cụm minh họa cách dùng động từ 連絡します.'},
+ {f:'気分が + いい／悪い',v:'cảm thấy khỏe / không khỏe',e:'今日は気分がいいです。',t:'Hôm nay tôi cảm thấy khỏe.',n:'Hai cụm 気分がいい và 気分が悪い đều có trong ảnh.'},
+ {f:'荷物が + 片づきます',v:'đồ đạc được dọn gọn',e:'荷物が片づきました。',t:'Đồ đạc đã được dọn gọn.',n:'Đúng cụm trong phần Hội thoại: 片づきます [荷物が～].'},
+ {f:'ごみを + 出します',v:'đổ / đem rác ra',e:'ごみを出します。',t:'Đem rác ra.',n:'Đúng cụm trong phần Hội thoại: 出します [ごみを～].'},
+ {f:'いつでも／どこでも',v:'bất cứ lúc nào / bất cứ ở đâu',e:'いつでも聞いてください。',t:'Lúc nào cũng có thể hỏi.',n:'Nhóm từ chỉ định có trong trang trái.'},
+ {f:'だれでも／なんでも',v:'ai cũng / cái gì cũng',e:'だれでも参加できます。',t:'Ai cũng có thể tham gia.',n:'なんでも cũng có thể viết là 何でも.'},
+ {f:'こんな～／そんな～／あんな～',v:'như thế này / thế đó / thế kia',e:'こんな場所',t:'nơi như thế này',n:'こんな: gần người nói; そんな: gần người nghe; あんな: xa cả hai.'},
+ {f:'～弁',v:'phương ngữ / giọng địa phương',e:'大阪弁',t:'phương ngữ Osaka',n:'Hậu tố ～弁 được ghi với nghĩa phương ngữ, tiếng, giọng.'},
+ {f:'～会社',v:'công ty ~',e:'旅行会社',t:'công ty du lịch',n:'Hậu tố ～会社 xuất hiện trong phần Hội thoại.'},
+ {f:'～様',v:'cách gọi kính trọng',e:'田中様',t:'ngài / ông / bà Tanaka',n:'～様 là kính ngữ của ～さん theo ghi chú trong sách.'}
+];
+const kanji = [
+ ['見','み','見ます','xem / kiểm tra'],['診','み','診ます','khám bệnh'],['探','さが','探します','tìm kiếm'],['捜','さが','捜します','tìm kiếm'],['遅','おく','遅れます','muộn'],['間','ま・あいだ','間に合います','khoảng / kịp'],['合','あ','間に合います','hợp / kịp'],['拾','ひろ','拾います','nhặt'],['連','れん','連絡します','liên'],['絡','らく','連絡します','lạc'],['気','き','気分','khí'],['分','ぶん','気分','phần'],['運','うん','運動会','vận'],['動','どう','運動会','động'],['会','かい','運動会','hội'],['盆','ぼん','盆踊り','lễ Bon'],['踊','おど','盆踊り','nhảy múa'],['場','ば','場所・置き場','nơi'],['所','しょ','場所','chỗ'],['財','ざい','財布','tài'],['布','ふ','財布','bố'],['国','こく','国会議事堂','quốc'],['議','ぎ','国会議事堂','nghị'],['事','じ','国会議事堂','sự'],['堂','どう','国会議事堂','đường'],['平','へい','平日','bằng / thường'],['日','にち','平日','ngày'],['今','こん','今度','nay'],['度','ど','今度','lần / độ'],['直','ちょく','直接','trực'],['接','せつ','直接','tiếp'],['何','なん','何でも','gì'],['片','かた','片づきます','mảnh / phiến'],['荷','に','荷物','hà'],['物','もの','荷物','vật'],['出','だ','出します','ra / xuất'],['燃','も','燃えるごみ','cháy'],['置','お','置き場','đặt'],['横','よこ','横','bên cạnh'],['瓶','びん','瓶','chai'],['缶','かん','缶','lon'],['社','しゃ','会社','xã'],['宇','う','宇宙','vũ'],['宙','ちゅう','宇宙','trụ'],['様','さま','～様','ngài'],['船','せん','宇宙船','thuyền'],['怖','こわ','怖い','sợ'],['違','ちが','違います','khác'],['飛','ひ','飛行士','bay'],['行','こう','飛行士','đi'],['士','し','飛行士','sĩ'],['星','ほし','星出彰彦','sao'],['彰','あき','星出彰彦','chữ trong tên riêng'],['彦','ひこ','星出彰彦','chữ trong tên riêng']
+];
+const questions = [
+ {q:'時間に（　　　）ので、急いでください。',s:'Chọn động từ có nghĩa “muộn giờ”.',a:['遅れます','間に合います','拾います','連絡します'],c:0,x:'遅れます（おくれます） nghĩa là chậm, muộn; sách ghi 時間に～.'},
+ {q:'電車の時間に（　　　）ように、早く家を出ます。',s:'Chọn từ có nghĩa “kịp giờ”.',a:['遅れます','間に合います','やります','違います'],c:1,x:'間に合います（まにあいます） nghĩa là kịp; sách ghi 時間に～.'},
+ {q:'道で財布を（　　　）。',s:'Chọn động từ “nhặt, lượm”.',a:['探します','診ます','拾います','出します'],c:2,x:'拾います（ひろいます） nghĩa là nhặt, lượm.'},
+ {q:'あとで友達に（　　　）します。',s:'Chọn từ để tạo cụm “liên lạc”.',a:['連絡','運動','直接','場所'],c:0,x:'連絡します（れんらくします） nghĩa là liên lạc.'},
+ {q:'今日は気分が（　　　）です。少し休みます。',s:'Chọn từ phù hợp với câu “hôm nay cảm thấy mệt”.',a:['いい','悪い','怖い','平日'],c:1,x:'気分が悪い nghĩa là cảm thấy không thoải mái, mệt.'},
+ {q:'学校の（　　　）で、みんなでスポーツをしました。',s:'Chọn “hội thi thể thao”.',a:['盆踊り','運動会','フリーマーケット','国会議事堂'],c:1,x:'運動会（うんどうかい） là hội thi thể thao.'},
+ {q:'古い服を売ったり買ったりする（　　　）へ行きます。',s:'Chọn “chợ đồ cũ, chợ trời”.',a:['場所','ボランティア','フリーマーケット','宇宙ステーション'],c:2,x:'フリーマーケット là chợ đồ cũ, chợ trời.'},
+ {q:'夏祭りで（　　　）を踊りました。',s:'Chọn điệu múa Bon.',a:['盆踊り','運動会','直接','気分'],c:0,x:'盆踊り（ぼんおどり） là múa Bon.'},
+ {q:'駅で財布を（　　　）ました。',s:'Chọn “tìm kiếm”.',a:['拾い','探し','片づき','遅れ'],c:1,x:'探します／捜します đều được ghi nghĩa tìm, tìm kiếm.'},
+ {q:'今日は（　　　）です。会社へ行きます。',s:'Chọn từ chỉ ngày thường.',a:['今度','平日','直接','何でも'],c:1,x:'平日（へいじつ） nghĩa là ngày thường.'},
+ {q:'大阪（　　　）を勉強しています。',s:'Chọn hậu tố chỉ phương ngữ / giọng.',a:['会社','様','弁','場'],c:2,x:'～弁 chỉ phương ngữ, tiếng hoặc giọng địa phương.'},
+ {q:'（　　　）、いっしょに映画を見ましょう。',s:'Chọn từ có nghĩa “lần tới”.',a:['今度','平日','横','怖い'],c:0,x:'今度（こんど） nghĩa là lần tới.'},
+ {q:'人に会って、（　　　）話したいです。',s:'Chọn từ “trực tiếp”.',a:['いつでも','直接','どこでも','なんでも'],c:1,x:'直接（ちょくせつ） nghĩa là trực tiếp.'},
+ {q:'質問があれば、（　　　）聞いてください。',s:'Chọn từ “lúc nào cũng”.',a:['どこでも','だれでも','いつでも','なんでも'],c:2,x:'いつでも nghĩa là lúc nào cũng.'},
+ {q:'このカードは（　　　）使えます。場所を選びません。',s:'Chọn từ “ở đâu cũng”.',a:['どこでも','いつでも','だれでも','こんな'],c:0,x:'どこでも nghĩa là ở đâu cũng.'},
+ {q:'この仕事は（　　　）できます。',s:'Chọn từ “ai cũng”.',a:['なんでも','だれでも','あんな','いつでも'],c:1,x:'だれでも nghĩa là ai cũng.'},
+ {q:'好きなものを選んでください。（　　　）いいですよ。',s:'Chọn từ “cái gì cũng”.',a:['何でも','誰でも','どこでも','今度'],c:0,x:'なんでも（何でも） nghĩa là cái gì cũng.'},
+ {q:'（　　　）かばんがほしいです。',s:'Chọn “như thế này” (gần người nói).',a:['そんな','あんな','こんな','どこでも'],c:2,x:'こんな～ nghĩa là ~ như thế này.'},
+ {q:'（　　　）大きな荷物、どこに置きますか。',s:'Chọn “như thế đó” (gần người nghe).',a:['こんな','そんな','あんな','いつでも'],c:1,x:'そんな～ nghĩa là ~ như thế đó, gần người nghe.'},
+ {q:'遠くに見える（　　　）山へ行きたいです。',s:'Chọn “như thế kia” (xa cả hai người).',a:['こんな','そんな','あんな','だれでも'],c:2,x:'あんな～ nghĩa là ~ như thế kia, xa cả người nói và người nghe.'},
+ {q:'荷物が（　　　）ました。部屋がきれいです。',s:'Chọn dạng đúng của 片づきます.',a:['片づき','出し','拾い','探し'],c:0,x:'片づきます [荷物が～] nghĩa là đồ đạc được dọn dẹp gọn gàng.'},
+ {q:'朝、（　　　）を出します。',s:'Chọn cụm “đem rác ra / đổ rác”.',a:['宇宙','ごみ','瓶','財布'],c:1,x:'出します [ごみを～] là đổ / để rác.'},
+ {q:'燃えるごみの（　　　）はどこですか。',s:'Chọn “nơi để”.',a:['置き場','横','会社','場所'],c:0,x:'置き場（おきば） nghĩa là nơi để.'},
+ {q:'瓶と（　　　）を分けてください。',s:'Chọn “lon”.',a:['ガス','缶','横','ごみ'],c:1,x:'缶（かん） nghĩa là lon.'},
+ {q:'机の（　　　）にかばんがあります。',s:'Chọn “bên cạnh”.',a:['横','瓶','宇宙','今度'],c:0,x:'横（よこ） nghĩa là bên cạnh.'},
+ {q:'宇宙を飛ぶ乗り物は（　　　）です。',s:'Chọn “tàu vũ trụ”.',a:['宇宙船','宇宙飛行士','宇宙ステーション','運動会'],c:0,x:'宇宙船（うちゅうせん） nghĩa là tàu vũ trụ.'},
+ {q:'宇宙で働く人は（　　　）です。',s:'Chọn “nhà du hành vũ trụ”.',a:['ボランティア','宇宙飛行士','会社','様'],c:1,x:'宇宙飛行士（うちゅうひこうし） là nhà du hành vũ trụ.'},
+ {q:'宇宙にある大きな施設の一つは（　　　）です。',s:'Chọn “trạm vũ trụ”.',a:['宇宙ステーション','フリーマーケット','国会議事堂','置き場'],c:0,x:'宇宙ステーション nghĩa là trạm vũ trụ.'},
+ {q:'「～さん」を丁寧に言うと「～（　　　）」です。',s:'Chọn hậu tố kính ngữ theo ghi chú trong sách.',a:['弁','会社','様','堂'],c:2,x:'～様（～さま） là cách gọi kính ngữ của ～さん.'},
+ {q:'「怖い」の意味はどれですか。',s:'Chọn nghĩa tiếng Việt đúng.',a:['khác','sợ','trực tiếp','ngày thường'],c:1,x:'怖い（こわい） nghĩa là sợ.'}
+];
+
+// ======================== DỮ LIỆU BÀI 27–28 ========================
+// Các mục Bài 26 được gắn lesson=26 để LMS có thể lọc riêng từng bài.
+vocab.forEach(v => { if (!v.lesson) v.lesson = 26; });
+patterns.forEach(v => { if (!v.lesson) v.lesson = 26; });
+kanji.forEach(v => { if (!v[4]) v[4] = 26; });
+questions.forEach(v => { if (!v.lesson) v.lesson = 26; });
+
+const extraVocab = [
+ // BÀI 27 — từ vựng chính
+ {lesson:27,jp:'飼います',r:'かいます',m:'nuôi (thú, vật nuôi)',cat:'Động từ',note:'Động từ nhóm I · ペットを飼います。'},
+ {lesson:27,jp:'走ります',r:'はしります',m:'chạy',cat:'Động từ',note:'Động từ nhóm I · 道を～ · chạy trên đường'},
+ {lesson:27,jp:'見えます',r:'みえます',m:'nhìn thấy; có thể trông thấy',cat:'Động từ',note:'Động từ nhóm II · 山が～ · nhìn thấy núi'},
+ {lesson:27,jp:'聞こえます',r:'きこえます',m:'nghe thấy; có thể nghe thấy',cat:'Động từ',note:'Động từ nhóm II · 音が～ · nghe thấy âm thanh'},
+ {lesson:27,jp:'できます',r:'できます',m:'được làm; được hoàn thành',cat:'Động từ',note:'Động từ nhóm II · 道が～ · con đường được làm/hoàn thành'},
+ {lesson:27,jp:'開きます',r:'ひらきます',m:'mở; tổ chức',cat:'Động từ',note:'Động từ nhóm II · 教室を～ · mở/tổ chức lớp học'},
+ {lesson:27,jp:'心配[な]',r:'しんぱい[な]',m:'lo lắng',cat:'Tính từ',note:'Tính từ な'},
+ {lesson:27,jp:'ペット',r:'ペット',m:'thú cưng, động vật nuôi',cat:'Danh từ'},
+ {lesson:27,jp:'鳥',r:'とり',m:'chim',cat:'Danh từ'},
+ {lesson:27,jp:'声',r:'こえ',m:'tiếng; giọng nói',cat:'Danh từ'},
+ {lesson:27,jp:'波',r:'なみ',m:'sóng',cat:'Danh từ'},
+ {lesson:27,jp:'花火',r:'はなび',m:'pháo hoa',cat:'Danh từ'},
+ {lesson:27,jp:'道具',r:'どうぐ',m:'dụng cụ',cat:'Danh từ'},
+ {lesson:27,jp:'クリーニング',r:'クリーニング',m:'giặt là; dịch vụ giặt khô',cat:'Danh từ'},
+ {lesson:27,jp:'家',r:'いえ',m:'nhà',cat:'Danh từ'},
+ {lesson:27,jp:'マンション',r:'マンション',m:'chung cư; căn hộ',cat:'Danh từ'},
+ {lesson:27,jp:'キッチン',r:'キッチン',m:'bếp',cat:'Danh từ'},
+ {lesson:27,jp:'～教室',r:'～きょうしつ',m:'lớp học ~',cat:'Hậu tố',note:'Ví dụ: 日本語教室'},
+ {lesson:27,jp:'パーティールーム',r:'パーティールーム',m:'phòng tổ chức tiệc',cat:'Địa điểm'},
+ {lesson:27,jp:'方',r:'かた',m:'vị, ngài; người (cách nói kính trọng)',cat:'Kính ngữ',note:'Kính ngữ của 人（ひと）'},
+ {lesson:27,jp:'～後',r:'～ご',m:'~ sau (về mặt thời gian)',cat:'Hậu tố',note:'Ví dụ: 3日後（みっかご）'},
+ {lesson:27,jp:'～しか',r:'～しか',m:'chỉ ~; chỉ có ~',cat:'Cấu trúc',note:'Đi với câu mang ý phủ định'},
+ {lesson:27,jp:'他の',r:'ほかの',m:'khác; một ... khác',cat:'Từ bổ nghĩa',note:'他の人（ほかのひと）'},
+ {lesson:27,jp:'はっきり',r:'はっきり',m:'rõ ràng',cat:'Trạng từ'},
+ // BÀI 27 — Hội thoại
+ {lesson:27,jp:'家具',r:'かぐ',m:'đồ gỗ trong nhà; đồ nội thất',cat:'Hội thoại'},
+ {lesson:27,jp:'本棚',r:'ほんだな',m:'giá sách',cat:'Hội thoại'},
+ {lesson:27,jp:'いつか',r:'いつか',m:'lúc nào đó; một ngày nào đó',cat:'Hội thoại'},
+ {lesson:27,jp:'建てます',r:'たてます',m:'xây (nhà, công trình)',cat:'Hội thoại',note:'Động từ nhóm II · 建物を建てます。'},
+ {lesson:27,jp:'すばらしい',r:'すばらしい',m:'tuyệt vời',cat:'Hội thoại'},
+ // BÀI 27 — Đọc hiểu
+ {lesson:27,jp:'子どもたち',r:'こどもたち',m:'bọn trẻ; trẻ em',cat:'Đọc hiểu'},
+ {lesson:27,jp:'大好き[な]',r:'だいすき[な]',m:'rất thích; rất yêu thích',cat:'Đọc hiểu'},
+ {lesson:27,jp:'主人公',r:'しゅじんこう',m:'nhân vật chính',cat:'Đọc hiểu'},
+ {lesson:27,jp:'形',r:'かたち',m:'hình dạng',cat:'Đọc hiểu'},
+ {lesson:27,jp:'不思議[な]',r:'ふしぎ[な]',m:'lạ; kỳ lạ; bí ẩn',cat:'Đọc hiểu'},
+ {lesson:27,jp:'ポケット',r:'ポケット',m:'chiếc túi; túi áo/quần',cat:'Đọc hiểu'},
+ {lesson:27,jp:'例えば',r:'たとえば',m:'ví dụ',cat:'Đọc hiểu'},
+ {lesson:27,jp:'付けます',r:'つけます',m:'gắn; đính; đặt thêm',cat:'Đọc hiểu',note:'Động từ nhóm II'},
+ {lesson:27,jp:'自由に',r:'じゆうに',m:'một cách tự do, thoải mái',cat:'Đọc hiểu'},
+ {lesson:27,jp:'空',r:'そら',m:'bầu trời',cat:'Đọc hiểu'},
+ {lesson:27,jp:'飛びます',r:'とびます',m:'bay',cat:'Đọc hiểu',note:'Động từ nhóm I · 空を飛びます。'},
+ {lesson:27,jp:'昔',r:'むかし',m:'ngày xưa; trước đây',cat:'Đọc hiểu'},
+ {lesson:27,jp:'自分',r:'じぶん',m:'tự mình; bản thân',cat:'Đọc hiểu'},
+ {lesson:27,jp:'将来',r:'しょうらい',m:'tương lai',cat:'Đọc hiểu'},
+ {lesson:27,jp:'ドラえもん',r:'ドラえもん',m:'tên nhân vật xuất hiện trong truyện tranh',cat:'Ghi chú'},
+
+ // BÀI 28 — từ vựng chính
+ {lesson:28,jp:'売れます',r:'うれます',m:'bán chạy',cat:'Động từ',note:'Động từ nhóm II · パンが～ · bánh mì bán chạy'},
+ {lesson:28,jp:'踊ります',r:'おどります',m:'nhảy; múa',cat:'Động từ',note:'Động từ nhóm I'},
+ {lesson:28,jp:'かみます',r:'かみます',m:'nhai; cắn',cat:'Động từ',note:'Động từ nhóm I'},
+ {lesson:28,jp:'選びます',r:'えらびます',m:'lựa chọn',cat:'Động từ',note:'Động từ nhóm I'},
+ {lesson:28,jp:'通います',r:'かよいます',m:'đi học/đi lại thường xuyên',cat:'Động từ',note:'Động từ nhóm I · 大学に～ · đi học đại học'},
+ {lesson:28,jp:'メモします',r:'メモします',m:'ghi lại; ghi chú; memo',cat:'Động từ',note:'Động từ nhóm III'},
+ {lesson:28,jp:'真面目[な]',r:'まじめ[な]',m:'nghiêm túc; chăm chỉ; ngoan',cat:'Tính từ'},
+ {lesson:28,jp:'熱心[な]',r:'ねっしん[な]',m:'nhiệt tình; say mê',cat:'Tính từ'},
+ {lesson:28,jp:'偉い',r:'えらい',m:'giỏi; đáng kính; vĩ đại',cat:'Tính từ'},
+ {lesson:28,jp:'丁度いい',r:'ちょうどいい',m:'vừa vặn; vừa đúng; phù hợp',cat:'Tính từ'},
+ {lesson:28,jp:'景色',r:'けしき',m:'phong cảnh',cat:'Danh từ'},
+ {lesson:28,jp:'美容院',r:'びよういん',m:'hiệu làm đẹp; tiệm làm tóc',cat:'Địa điểm'},
+ {lesson:28,jp:'台所',r:'だいどころ',m:'nhà bếp',cat:'Địa điểm'},
+ {lesson:28,jp:'経験',r:'けいけん',m:'kinh nghiệm',cat:'Danh từ',note:'経験があります／経験をします'},
+ {lesson:28,jp:'力',r:'ちから',m:'sức mạnh; năng lực',cat:'Danh từ'},
+ {lesson:28,jp:'人気',r:'にんき',m:'sự yêu thích; mức độ nổi tiếng',cat:'Danh từ',note:'学生に人気があります · được sinh viên yêu thích'},
+ {lesson:28,jp:'形',r:'かたち',m:'hình dạng',cat:'Danh từ'},
+ {lesson:28,jp:'色',r:'いろ',m:'màu sắc',cat:'Danh từ'},
+ {lesson:28,jp:'味',r:'あじ',m:'vị; hương vị',cat:'Danh từ'},
+ {lesson:28,jp:'ガム',r:'ガム',m:'kẹo cao su',cat:'Danh từ'},
+ {lesson:28,jp:'品物',r:'しなもの',m:'hàng hóa; món hàng',cat:'Danh từ'},
+ {lesson:28,jp:'値段',r:'ねだん',m:'giá cả',cat:'Danh từ'},
+ {lesson:28,jp:'給料',r:'きゅうりょう',m:'lương',cat:'Danh từ'},
+ {lesson:28,jp:'ボーナス',r:'ボーナス',m:'tiền thưởng; thưởng',cat:'Danh từ'},
+ {lesson:28,jp:'ゲーム',r:'ゲーム',m:'trò chơi; game',cat:'Danh từ'},
+ {lesson:28,jp:'番組',r:'ばんぐみ',m:'chương trình (phát thanh/truyền hình)',cat:'Danh từ'},
+ {lesson:28,jp:'ドラマ',r:'ドラマ',m:'phim truyền hình; phim dài tập',cat:'Danh từ'},
+ {lesson:28,jp:'歌手',r:'かしゅ',m:'ca sĩ',cat:'Con người'},
+ {lesson:28,jp:'小説',r:'しょうせつ',m:'tiểu thuyết',cat:'Danh từ'},
+ {lesson:28,jp:'小説家',r:'しょうせつか',m:'nhà văn; tiểu thuyết gia',cat:'Con người'},
+ {lesson:28,jp:'～家',r:'～か',m:'nhà ~; người làm nghề ~',cat:'Hậu tố',note:'Ví dụ: 小説家（しょうせつか）'},
+ {lesson:28,jp:'～機',r:'～き',m:'máy ~',cat:'Hậu tố'},
+ // BÀI 28 — gia đình, trạng từ, hội thoại, đọc hiểu
+ {lesson:28,jp:'息子',r:'むすこ',m:'con trai mình',cat:'Gia đình'},
+ {lesson:28,jp:'息子さん',r:'むすこさん',m:'con trai người khác',cat:'Gia đình',note:'Cách gọi lịch sự'},
+ {lesson:28,jp:'娘',r:'むすめ',m:'con gái mình',cat:'Gia đình'},
+ {lesson:28,jp:'娘さん',r:'むすめさん',m:'con gái người khác',cat:'Gia đình',note:'Cách gọi lịch sự'},
+ {lesson:28,jp:'自分',r:'じぶん',m:'mình; bản thân',cat:'Gia đình'},
+ {lesson:28,jp:'将来',r:'しょうらい',m:'tương lai',cat:'Thời gian'},
+ {lesson:28,jp:'暫く',r:'しばらく',m:'một lúc; một thời gian',cat:'Trạng từ'},
+ {lesson:28,jp:'大抵',r:'たいてい',m:'thường thì; phần lớn',cat:'Trạng từ'},
+ {lesson:28,jp:'それに',r:'それに',m:'hơn nữa; thêm vào đó',cat:'Liên từ'},
+ {lesson:28,jp:'それで',r:'それで',m:'vì thế; bởi vậy',cat:'Liên từ'},
+ {lesson:28,jp:'[ちょっと]お願いがあるんですが',r:'[ちょっと]おねがいがあるんですが',m:'Tôi có [chút] việc muốn nhờ.',cat:'Hội thoại',note:'Cách mở lời nhờ vả lịch sự; phần trong ngoặc là tùy chọn'},
+ {lesson:28,jp:'実は',r:'じつは',m:'thực ra; thật ra',cat:'Hội thoại'},
+ {lesson:28,jp:'会話',r:'かいわ',m:'hội thoại; cuộc trò chuyện',cat:'Hội thoại'},
+ {lesson:28,jp:'うーん',r:'うーん',m:'ừm; để xem nào',cat:'Hội thoại'},
+ {lesson:28,jp:'お知らせ',r:'おしらせ',m:'thông báo',cat:'Đọc hiểu'},
+ {lesson:28,jp:'参加します',r:'さんかします',m:'tham gia',cat:'Đọc hiểu',note:'Động từ nhóm III'},
+ {lesson:28,jp:'日にち',r:'ひにち',m:'ngày; ngày tháng (thời gian)',cat:'Đọc hiểu'},
+ {lesson:28,jp:'土曜日',r:'どようび',m:'thứ bảy',cat:'Đọc hiểu'},
+ {lesson:28,jp:'体育館',r:'たいいくかん',m:'nhà thi đấu thể thao; nhà thể chất',cat:'Đọc hiểu'},
+ {lesson:28,jp:'無料',r:'むりょう',m:'miễn phí',cat:'Đọc hiểu'},
+ {lesson:28,jp:'誘います',r:'さそいます',m:'mời; rủ',cat:'Đọc hiểu',note:'Động từ nhóm I'},
+ {lesson:28,jp:'イベント',r:'イベント',m:'sự kiện',cat:'Đọc hiểu'}
+];
+vocab.push(...extraVocab);
+
+const extraPatterns = [
+ // Bài 27
+ {lesson:27,f:'ペットを + 飼います',v:'nuôi thú cưng',e:'ペットを飼っています。',t:'Tôi đang nuôi thú cưng.',n:'Sách ghi 飼います（かいます）.'},
+ {lesson:27,f:'道を + 走ります',v:'chạy trên đường',e:'道を走ります。',t:'Chạy trên đường.',n:'Giữ trợ từ を đúng như phần ngoặc vuông: [道を～].'},
+ {lesson:27,f:'山が + 見えます',v:'nhìn thấy núi',e:'窓から山が見えます。',t:'Từ cửa sổ có thể nhìn thấy núi.',n:'Sách ghi 見えます [山が～].'},
+ {lesson:27,f:'音が + 聞こえます',v:'nghe thấy âm thanh',e:'外から音が聞こえます。',t:'Nghe thấy âm thanh từ bên ngoài.',n:'Sách ghi 聞こえます [音が～].'},
+ {lesson:27,f:'道が + できます',v:'con đường được làm/hoàn thành',e:'新しい道ができました。',t:'Một con đường mới đã được làm xong.',n:'Sách ghi できます [道が～].'},
+ {lesson:27,f:'教室を + 開きます',v:'mở / tổ chức lớp học',e:'日本語の教室を開きます。',t:'Mở một lớp học tiếng Nhật.',n:'Sách ghi 開きます [教室を～].'},
+ {lesson:27,f:'～教室',v:'lớp học về ~',e:'日本語教室',t:'lớp học tiếng Nhật',n:'Hậu tố 教室（きょうしつ）.'},
+ {lesson:27,f:'～後（ご）',v:'sau ~ (thời gian)',e:'三日後に会いましょう。',t:'Hãy gặp nhau sau ba ngày.',n:'Sách ghi ～ご với nghĩa “~ sau” về mặt thời gian.'},
+ {lesson:27,f:'～しか + phủ định',v:'chỉ ~; chỉ có ~',e:'千円しかありません。',t:'Chỉ có 1.000 yên.',n:'Theo ghi chú trong sách, しか được dùng với thể phủ định.'},
+ {lesson:27,f:'他の + danh từ',v:'một ... khác',e:'他の本を読みます。',t:'Đọc một quyển sách khác.',n:'他の（ほかの） bổ nghĩa cho danh từ.'},
+ {lesson:27,f:'大好き[な] + danh từ',v:'rất yêu thích',e:'大好きなキャラクター',t:'nhân vật rất yêu thích',n:'Sách ghi 大好き[な].'},
+ {lesson:27,f:'不思議[な] + danh từ',v:'kỳ lạ; bí ẩn',e:'不思議なポケット',t:'chiếc túi kỳ lạ',n:'Sách ghi 不思議[な].'},
+ {lesson:27,f:'いつか + 建てます',v:'một ngày nào đó sẽ xây',e:'いつか家を建てたいです。',t:'Một ngày nào đó tôi muốn xây nhà.',n:'いつか và 建てます xuất hiện trong phần Hội thoại.'},
+ {lesson:27,f:'名前を + 付けます',v:'đặt / gắn tên',e:'名前を付けます。',t:'Đặt tên.',n:'Ví dụ minh họa động từ 付けます（つけます）.'},
+ {lesson:27,f:'自由に + động từ',v:'một cách tự do, thoải mái',e:'自由に飛びます。',t:'Bay tự do.',n:'自由に（じゆうに）.'},
+ {lesson:27,f:'空を + 飛びます',v:'bay trên bầu trời',e:'鳥が空を飛んでいます。',t:'Chim đang bay trên bầu trời.',n:'飛びます（とびます）.'},
+ // Bài 28
+ {lesson:28,f:'パンが + 売れます',v:'bánh mì bán chạy',e:'この店はパンがよく売れます。',t:'Cửa hàng này bán bánh mì rất chạy.',n:'Sách ghi 売れます [パンが～].'},
+ {lesson:28,f:'選びます',v:'lựa chọn đồ vật / phương án',e:'好きな色を選びます。',t:'Chọn màu mình thích.',n:'選びます（えらびます）.'},
+ {lesson:28,f:'大学に + 通います',v:'đi học đại học / đi lại thường xuyên',e:'大学に通っています。',t:'Tôi đang theo học đại học.',n:'Sách ghi 通います [大学に～].'},
+ {lesson:28,f:'メモします',v:'ghi chú, ghi lại',e:'大切なことをメモします。',t:'Ghi lại điều quan trọng.',n:'メモします là động từ nhóm III.'},
+ {lesson:28,f:'まじめ[な] + danh từ',v:'nghiêm túc; chăm chỉ',e:'まじめな学生',t:'học sinh/sinh viên nghiêm túc.',n:'Sách ghi まじめ[な].'},
+ {lesson:28,f:'熱心[な] + danh từ',v:'nhiệt tình; say mê',e:'熱心な人',t:'người nhiệt tình.',n:'Sách ghi 熱心[な].'},
+ {lesson:28,f:'丁度いい',v:'vừa vặn; phù hợp',e:'この大きさは丁度いいです。',t:'Kích cỡ này vừa vặn.',n:'Cụm 丁度いい（ちょうどいい）.'},
+ {lesson:28,f:'経験があります',v:'có kinh nghiệm',e:'日本へ行った経験があります。',t:'Tôi có kinh nghiệm từng đi Nhật.',n:'Sách ghi 経験 và chú thích ～があります.'},
+ {lesson:28,f:'経験をします',v:'trải nghiệm; có trải nghiệm',e:'いろいろな経験をしました。',t:'Tôi đã có nhiều trải nghiệm.',n:'Sách ghi chú thích ～をします.'},
+ {lesson:28,f:'学生に + 人気があります',v:'được sinh viên yêu thích',e:'この番組は学生に人気があります。',t:'Chương trình này được sinh viên yêu thích.',n:'Sách ghi 人気 và phần trong ngoặc [学生に～].'},
+ {lesson:28,f:'～家（か）',v:'nhà ~; người làm nghề ~',e:'小説家',t:'nhà văn; tiểu thuyết gia',n:'Hậu tố ～家.'},
+ {lesson:28,f:'～機（き）',v:'máy ~',e:'飛行機',t:'máy bay',n:'Hậu tố ～機.'},
+ {lesson:28,f:'息子／息子さん',v:'con trai mình / con trai người khác',e:'息子は学生です。',t:'Con trai tôi là sinh viên.',n:'息子 dùng cho con trai mình; 息子さん dùng để nói về con trai người khác.'},
+ {lesson:28,f:'娘／娘さん',v:'con gái mình / con gái người khác',e:'娘は元気です。',t:'Con gái tôi khỏe.',n:'娘 dùng cho con gái mình; 娘さん dùng để nói về con gái người khác.'},
+ {lesson:28,f:'それに',v:'hơn nữa; thêm vào đó',e:'この店は安いです。それに、おいしいです。',t:'Cửa hàng này rẻ. Hơn nữa, đồ ăn còn ngon.',n:'Từ nối bổ sung thông tin.'},
+ {lesson:28,f:'それで',v:'vì thế; bởi vậy',e:'雨でした。それで、行きませんでした。',t:'Trời mưa. Vì thế tôi đã không đi.',n:'Từ nối nêu kết quả/lý do dẫn đến kết quả.'},
+ {lesson:28,f:'[ちょっと]お願いがあるんですが',v:'mở lời nhờ vả lịch sự',e:'ちょっとお願いがあるんですが。',t:'Tôi có chút việc muốn nhờ.',n:'Câu mẫu thuộc phần Hội thoại trong ảnh.'},
+ {lesson:28,f:'実は + nội dung',v:'thực ra; thật ra',e:'実は、お願いがあります。',t:'Thực ra, tôi có việc muốn nhờ.',n:'実は（じつは） thuộc phần Hội thoại.'},
+ {lesson:28,f:'イベントに + 参加します',v:'tham gia sự kiện',e:'土曜日のイベントに参加します。',t:'Tham gia sự kiện vào thứ bảy.',n:'参加します là động từ nhóm III.'},
+ {lesson:28,f:'人を + 誘います',v:'mời / rủ ai đó',e:'友達をイベントに誘います。',t:'Rủ bạn tham gia sự kiện.',n:'誘います（さそいます）.'},
+ {lesson:28,f:'無料の + danh từ',v:'miễn phí',e:'無料のイベント',t:'sự kiện miễn phí',n:'Kết hợp từ vựng trong phần Đọc hiểu.'}
+];
+patterns.push(...extraPatterns);
+
+const extraKanji = [
+ // Bài 27 — Kanji xuất hiện trong từ/cụm ở trang
+ ['飼','か','飼います','nuôi',27],['走','はし','走ります','chạy',27],['道','みち','道を走ります','đường',27],['見','み','見えます','nhìn thấy',27],['山','やま','山が見えます','núi',27],['聞','き','聞こえます','nghe',27],['音','おと','音が聞こえます','âm thanh',27],['開','ひら','開きます','mở',27],['教','きょう','教室','dạy',27],['室','しつ','教室','phòng',27],['心','しん','心配','tâm',27],['配','ぱい','心配','lo lắng',27],['鳥','とり','鳥','chim',27],['声','こえ','声','tiếng/giọng',27],['波','なみ','波','sóng',27],['花','はな','花火','hoa',27],['火','び','花火','lửa',27],['具','ぐ','道具','dụng cụ',27],['家','いえ','家','nhà',27],['方','かた','方','vị/ngài',27],['後','ご','～後','sau',27],['他','ほか','他の','khác',27],['子','こ','子どもたち','trẻ em',27],['大','だい','大好き','rất',27],['好','す','大好き','thích',27],['主','しゅ','主人公','chủ',27],['人','じん','主人公','người',27],['公','こう','主人公','công',27],['形','かたち','形','hình dạng',27],['不','ふ','不思議','không/bất',27],['思','し','不思議','nghĩ',27],['議','ぎ','不思議','nghị',27],['例','れい','例えば','ví dụ',27],['付','つ','付けます','gắn',27],['自','じ','自分','tự',27],['由','ゆう','自由','do',27],['空','そら','空','bầu trời',27],['飛','と','飛びます','bay',27],['昔','むかし','昔','ngày xưa',27],['将','しょう','将来','tương lai',27],['来','らい','将来','đến',27],['具','ぐ','家具','đồ nội thất',27],['本','ほん','本棚','sách',27],['棚','だな','本棚','giá/kệ',27],['建','た','建てます','xây',27],
+ // Bài 28 — Kanji xuất hiện trong từ/cụm ở trang
+ ['売','う','売れます','bán',28],['踊','おど','踊ります','nhảy/múa',28],['選','えら','選びます','chọn',28],['通','かよ','通います','đi lại',28],['真','ま','真面目','thật',28],['面','めん','真面目','mặt',28],['目','め','真面目','mắt',28],['熱','ねっ','熱心','nhiệt',28],['偉','えら','偉い','giỏi/vĩ đại',28],['丁','ちょう','丁度いい','đinh/vừa',28],['度','ど','丁度いい','mức/độ',28],['景','けい','景色','cảnh',28],['色','いろ','色','màu',28],['美','び','美容院','đẹp',28],['容','よう','美容院','dung',28],['院','いん','美容院','viện',28],['台','だい','台所','bệ/bàn',28],['所','どころ','台所','nơi',28],['経','けい','経験','kinh',28],['験','けん','経験','nghiệm',28],['力','ちから','力','sức mạnh',28],['気','き','人気','khí',28],['味','あじ','味','vị',28],['品','しな','品物','hàng/phẩm',28],['物','もの','品物','vật',28],['値','ね','値段','giá trị',28],['段','だん','値段','bậc/đoạn',28],['給','きゅう','給料','cấp',28],['料','りょう','給料','liệu',28],['番','ばん','番組','số/thứ tự',28],['組','ぐみ','番組','nhóm',28],['歌','か','歌手','ca',28],['手','しゅ','歌手','tay/người làm',28],['小','しょう','小説','nhỏ',28],['説','せつ','小説','thuyết',28],['家','か','小説家','nhà',28],['機','き','～機','máy',28],['息','むす','息子','hơi/thở',28],['子','こ','息子','con',28],['娘','むすめ','娘','con gái',28],['分','ぶん','自分','phần/bản thân',28],['暫','しば','暫く','tạm',28],['願','ねが','お願い','mong/nhờ',28],['実','じつ','実は','thực',28],['会','かい','会話','hội',28],['話','わ','会話','nói chuyện',28],['知','し','お知らせ','biết/thông báo',28],['参','さん','参加します','tham gia',28],['加','か','参加します','thêm',28],['日','にち','日にち','ngày',28],['土','ど','土曜日','đất/thứ bảy',28],['曜','よう','土曜日','thứ',28],['館','かん','体育館','nhà lớn',28],['無','む','無料','không',28],['料','りょう','無料','phí',28],['誘','さそ','誘います','mời/rủ',28]
+];
+extraKanji.forEach(k => { if (!kanji.some(old => old[4]===k[4] && old[0]===k[0])) kanji.push(k); });
+
+const extraQuestions = [
+ // Bài 27
+ {lesson:27,q:'ペットを（　　　）います。',s:'Chọn động từ “nuôi”.',a:['飼って','走って','聞こえて','開いて'],c:0,x:'飼います（かいます） nghĩa là nuôi thú cưng.'},
+ {lesson:27,q:'毎朝、この道を（　　　）います。',s:'Chọn động từ “chạy” với cụm 道を～.',a:['走って','見えて','飼って','できて'],c:0,x:'Sách ghi 走ります [道を～] · chạy trên đường.'},
+ {lesson:27,q:'窓から富士山が（　　　）。',s:'Chọn động từ “nhìn thấy”.',a:['聞こえます','見えます','開きます','飼います'],c:1,x:'見えます（みえます） đi với 山が～.'},
+ {lesson:27,q:'隣の部屋から音が（　　　）。',s:'Chọn động từ “nghe thấy”.',a:['見えます','できます','聞こえます','走ります'],c:2,x:'聞こえます（きこえます） đi với 音が～.'},
+ {lesson:27,q:'新しい道が（　　　）。',s:'Chọn động từ trong cụm 道が～.',a:['できます','飼います','付けます','飛びます'],c:0,x:'できます [道が～] nghĩa là con đường được làm/hoàn thành.'},
+ {lesson:27,q:'来月、日本語の教室を（　　　）。',s:'Chọn động từ “mở, tổ chức”.',a:['開きます','見えます','聞こえます','走ります'],c:0,x:'開きます（ひらきます） đi với 教室を～.'},
+ {lesson:27,q:'「心配な人」の意味はどれですか。',s:'Chọn nghĩa gần nhất của 心配[な].',a:['lo lắng','tuyệt vời','tự do','rõ ràng'],c:0,x:'心配[な] nghĩa là lo lắng.'},
+ {lesson:27,q:'「鳥」は何ですか。',s:'Chọn nghĩa tiếng Việt.',a:['sóng','chim','tiếng nói','pháo hoa'],c:1,x:'鳥（とり） nghĩa là chim.'},
+ {lesson:27,q:'「波」の読み方はどれですか。',s:'Chọn cách đọc đúng.',a:['はなび','なみ','こえ','どうぐ'],c:1,x:'波 đọc là なみ, nghĩa là sóng.'},
+ {lesson:27,q:'花火の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['pháo hoa','giá sách','dụng cụ','bầu trời'],c:0,x:'花火（はなび） nghĩa là pháo hoa.'},
+ {lesson:27,q:'「道具」は何ですか。',s:'Chọn nghĩa tiếng Việt.',a:['đồ nội thất','dụng cụ','chung cư','phòng tiệc'],c:1,x:'道具（どうぐ） nghĩa là dụng cụ.'},
+ {lesson:27,q:'「マンション」は何ですか。',s:'Chọn nghĩa đúng theo từ vựng bài.',a:['chung cư','nhà bếp','giặt là','giá sách'],c:0,x:'マンション nghĩa là chung cư/căn hộ.'},
+ {lesson:27,q:'「～教室」はどんな意味ですか。',s:'Chọn nghĩa của hậu tố ～教室.',a:['lớp học ~','sau ~','chỉ ~','máy ~'],c:0,x:'～教室 chỉ lớp học về một chủ đề nào đó, ví dụ 日本語教室.'},
+ {lesson:27,q:'「～後（ご）」の意味はどれですか。',s:'Chọn nghĩa về thời gian.',a:['trước ~','sau ~','khác','chỉ ~'],c:1,x:'～後（ご） nghĩa là sau một khoảng thời gian.'},
+ {lesson:27,q:'「100円しかありません」はどういう意味ですか。',s:'Chú ý しか đi với phủ định.',a:['Có đúng 100 yên thôi','Có hơn 100 yên','Không có đồng yên nào','Có 100 yên mỗi ngày'],c:0,x:'～しかありません nghĩa là chỉ có 100 yên; しか thường đi với phủ định.'},
+ {lesson:27,q:'「他の本」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['quyển sách khác','quyển sách mới','quyển sách lớn','quyển sách cũ'],c:0,x:'他の（ほかの） nghĩa là khác.'},
+ {lesson:27,q:'「はっきり話してください」の意味はどれですか。',s:'Chọn nghĩa của はっきり.',a:['hãy nói rõ ràng','hãy nói nhỏ','hãy nói nhanh','hãy nói tự do'],c:0,x:'はっきり nghĩa là rõ ràng.'},
+ {lesson:27,q:'「家具」は何ですか。',s:'Chọn nghĩa đúng.',a:['đồ nội thất','sóng biển','pháo hoa','lớp học'],c:0,x:'家具（かぐ） nghĩa là đồ gỗ trong nhà/đồ nội thất.'},
+ {lesson:27,q:'「本棚」は何ですか。',s:'Chọn nghĩa tiếng Việt.',a:['giá sách','bàn học','tủ lạnh','cửa sổ'],c:0,x:'本棚（ほんだな） nghĩa là giá sách.'},
+ {lesson:27,q:'「建てます」の読み方はどれですか。',s:'Chọn cách đọc đúng.',a:['たてます','つけます','とびます','かいます'],c:0,x:'建てます đọc là たてます, nghĩa là xây.'},
+ {lesson:27,q:'「子どもたち」は何ですか。',s:'Chọn nghĩa đúng.',a:['bọn trẻ','nhân vật chính','người lớn','người khác'],c:0,x:'子どもたち nghĩa là bọn trẻ/trẻ em.'},
+ {lesson:27,q:'「主人公」は何ですか。',s:'Chọn nghĩa đúng.',a:['nhân vật chính','hình dạng','chiếc túi','bầu trời'],c:0,x:'主人公（しゅじんこう） nghĩa là nhân vật chính.'},
+ {lesson:27,q:'「不思議なポケット」は nghĩa là gì?',s:'Chọn nghĩa của cụm trong phần Đọc hiểu.',a:['chiếc túi kỳ lạ','chiếc túi miễn phí','chiếc túi lớn','chiếc túi khác'],c:0,x:'不思議[な] nghĩa là lạ/kỳ lạ; ポケット là chiếc túi.'},
+ {lesson:27,q:'「例えば」の読み方はどれですか。',s:'Chọn cách đọc đúng.',a:['たとえば','しょうらい','じゆうに','むかし'],c:0,x:'例えば đọc là たとえば, nghĩa là ví dụ.'},
+ {lesson:27,q:'「自由に」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['một cách tự do','ngày xưa','lo lắng','rõ ràng'],c:0,x:'自由に（じゆうに） nghĩa là một cách tự do, thoải mái.'},
+ {lesson:27,q:'「空」は「そら」と読むと何を意味しますか。',s:'Chọn nghĩa trong bài.',a:['bầu trời','khoảng trống','nhà','giá sách'],c:0,x:'空（そら） nghĩa là bầu trời.'},
+ {lesson:27,q:'鳥が空を（　　　）。',s:'Chọn động từ “bay”.',a:['飛びます','建てます','付けます','開きます'],c:0,x:'飛びます（とびます） nghĩa là bay.'},
+ {lesson:27,q:'「昔」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['ngày xưa','tương lai','lúc nào đó','lần tới'],c:0,x:'昔（むかし） nghĩa là ngày xưa.'},
+ {lesson:27,q:'「自分」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['bản thân','người khác','trẻ em','nhân vật chính'],c:0,x:'自分（じぶん） nghĩa là mình/bản thân.'},
+ {lesson:27,q:'「将来」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['tương lai','ngày xưa','sau ba ngày','lúc nào đó'],c:0,x:'将来（しょうらい） nghĩa là tương lai.'},
+
+ // Bài 28
+ {lesson:28,q:'この店のパンはよく（　　　）。',s:'Chọn động từ “bán chạy”.',a:['売れます','踊ります','選びます','通います'],c:0,x:'売れます（うれます） nghĩa là bán chạy; sách ghi パンが～.'},
+ {lesson:28,q:'音楽に合わせて（　　　）。',s:'Chọn động từ “nhảy, múa”.',a:['踊ります','かみます','メモします','売れます'],c:0,x:'踊ります（おどります） nghĩa là nhảy/múa.'},
+ {lesson:28,q:'ガムをよく（　　　）。',s:'Chọn động từ “nhai”.',a:['かみます','選びます','通います','誘います'],c:0,x:'かみます nghĩa là nhai/cắn.'},
+ {lesson:28,q:'好きな色を（　　　）ください。',s:'Chọn động từ “lựa chọn”.',a:['選んで','踊って','売れて','通って'],c:0,x:'選びます（えらびます） nghĩa là lựa chọn.'},
+ {lesson:28,q:'兄は大学に（　　　）います。',s:'Chọn động từ đi với 大学に～.',a:['通って','売れて','かんで','踊って'],c:0,x:'通います（かよいます） đi với 大学に～.'},
+ {lesson:28,q:'忘れないように、住所を（　　　）します。',s:'Chọn từ “ghi chú”.',a:['メモ','ボーナス','ドラマ','イベント'],c:0,x:'メモします nghĩa là ghi lại/ghi chú.'},
+ {lesson:28,q:'彼は（　　　）な学生です。',s:'Chọn “nghiêm túc”.',a:['真面目','景色','無料','人気'],c:0,x:'真面目[な] nghĩa là nghiêm túc, chăm chỉ.'},
+ {lesson:28,q:'彼女は仕事に（　　　）です。',s:'Chọn “nhiệt tình”.',a:['熱心','丁度','景色','値段'],c:0,x:'熱心[な] nghĩa là nhiệt tình, say mê.'},
+ {lesson:28,q:'この靴のサイズは（　　　）いいです。',s:'Chọn cụm “vừa vặn”.',a:['ちょうど','たいてい','しばらく','それに'],c:0,x:'丁度いい（ちょうどいい） nghĩa là vừa vặn/phù hợp.'},
+ {lesson:28,q:'山の（　　　）がとてもきれいです。',s:'Chọn “phong cảnh”.',a:['景色','給料','経験','品物'],c:0,x:'景色（けしき） nghĩa là phong cảnh.'},
+ {lesson:28,q:'髪を切りに（　　　）へ行きます。',s:'Chọn “tiệm làm tóc”.',a:['美容院','体育館','台所','本棚'],c:0,x:'美容院（びよういん） là hiệu làm đẹp/tiệm làm tóc.'},
+ {lesson:28,q:'料理を作るところは（　　　）です。',s:'Chọn “nhà bếp”.',a:['台所','体育館','美容院','本棚'],c:0,x:'台所（だいどころ） nghĩa là nhà bếp.'},
+ {lesson:28,q:'日本へ行った（　　　）があります。',s:'Chọn danh từ “kinh nghiệm”.',a:['経験','景色','給料','人気'],c:0,x:'経験があります nghĩa là có kinh nghiệm/trải nghiệm.'},
+ {lesson:28,q:'この番組は学生に（　　　）があります。',s:'Chọn “được yêu thích”.',a:['人気','力','味','値段'],c:0,x:'人気があります; sách ghi [学生に～] được yêu thích.'},
+ {lesson:28,q:'「形」の読み方はどれですか。',s:'Chọn cách đọc đúng.',a:['かたち','いろ','あじ','ちから'],c:0,x:'形 đọc là かたち, nghĩa là hình dạng.'},
+ {lesson:28,q:'「味」は何ですか。',s:'Chọn nghĩa đúng.',a:['vị','màu sắc','giá cả','lương'],c:0,x:'味（あじ） nghĩa là vị/hương vị.'},
+ {lesson:28,q:'「品物」は何ですか。',s:'Chọn nghĩa đúng.',a:['hàng hóa','tiền thưởng','chương trình','tiểu thuyết'],c:0,x:'品物（しなもの） nghĩa là hàng hóa/món hàng.'},
+ {lesson:28,q:'「値段」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['giá cả','lương','sức mạnh','kinh nghiệm'],c:0,x:'値段（ねだん） nghĩa là giá cả.'},
+ {lesson:28,q:'「給料」は何ですか。',s:'Chọn nghĩa đúng.',a:['lương','tiền thưởng','hàng hóa','giá sách'],c:0,x:'給料（きゅうりょう） nghĩa là lương.'},
+ {lesson:28,q:'「ボーナス」は何ですか。',s:'Chọn nghĩa đúng.',a:['tiền thưởng','lương cơ bản','phong cảnh','sự kiện'],c:0,x:'ボーナス nghĩa là tiền thưởng.'},
+ {lesson:28,q:'テレビの「番組」は何ですか。',s:'Chọn nghĩa đúng.',a:['chương trình','ca sĩ','tiểu thuyết','trò chơi'],c:0,x:'番組（ばんぐみ） nghĩa là chương trình.'},
+ {lesson:28,q:'「歌手」は何ですか。',s:'Chọn nghĩa đúng.',a:['ca sĩ','nhà văn','nhân vật chính','con trai'],c:0,x:'歌手（かしゅ） nghĩa là ca sĩ.'},
+ {lesson:28,q:'小説を書く人は（　　　）です。',s:'Chọn “nhà văn/tiểu thuyết gia”.',a:['小説家','歌手','息子','主人公'],c:0,x:'小説家（しょうせつか） nghĩa là nhà văn/tiểu thuyết gia.'},
+ {lesson:28,q:'「～機（き）」の意味はどれですか。',s:'Chọn nghĩa hậu tố.',a:['máy ~','nhà ~','lớp học ~','sau ~'],c:0,x:'～機（き） là hậu tố chỉ máy ~.'},
+ {lesson:28,q:'「息子」は ai?',s:'Chọn cách dùng đúng.',a:['con trai mình','con trai người khác','con gái mình','con gái người khác'],c:0,x:'息子（むすこ） là con trai mình; 息子さん dùng khi nói về con trai người khác.'},
+ {lesson:28,q:'「娘さん」は ai?',s:'Chọn cách dùng đúng.',a:['con gái người khác','con gái mình','con trai mình','con trai người khác'],c:0,x:'娘さん（むすめさん） là con gái người khác; 娘 là con gái mình.'},
+ {lesson:28,q:'「しばらくお待ちください」の「しばらく」は gì?',s:'Chọn nghĩa đúng.',a:['một lúc','thường thì','hơn nữa','vì thế'],c:0,x:'暫く（しばらく） nghĩa là một lúc/một thời gian.'},
+ {lesson:28,q:'「たいてい」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['thường thì','một lúc','thực ra','hơn nữa'],c:0,x:'大抵（たいてい） nghĩa là thường thì/phần lớn.'},
+ {lesson:28,q:'この店は安いです。（　　　）、おいしいです。',s:'Chọn từ nối bổ sung “hơn nữa”.',a:['それに','それで','実は','しばらく'],c:0,x:'それに dùng để bổ sung thông tin: hơn nữa.'},
+ {lesson:28,q:'雨が降りました。（　　　）、試合は中止です。',s:'Chọn từ nối chỉ kết quả “vì thế”.',a:['それで','それに','たいてい','しばらく'],c:0,x:'それで nối lý do với kết quả: vì thế/bởi vậy.'},
+ {lesson:28,q:'「ちょっとお願いがあるんですが」は何を表しますか。',s:'Chọn ý nghĩa câu mở lời.',a:['Tôi có chút việc muốn nhờ','Tôi không muốn đi','Tôi đã tham gia','Tôi thường làm việc'],c:0,x:'Đây là cách mở lời lịch sự khi muốn nhờ ai đó một việc.'},
+ {lesson:28,q:'「実は」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['thực ra','hơn nữa','miễn phí','một lúc'],c:0,x:'実は（じつは） nghĩa là thực ra/thật ra.'},
+ {lesson:28,q:'イベントに（　　　）します。',s:'Chọn động từ “tham gia”.',a:['参加','連絡','メモ','相談'],c:0,x:'参加します（さんかします） nghĩa là tham gia.'},
+ {lesson:28,q:'友達をパーティーに（　　　）。',s:'Chọn động từ “mời/rủ”.',a:['誘います','選びます','売れます','通います'],c:0,x:'誘います（さそいます） nghĩa là mời/rủ.'},
+ {lesson:28,q:'「土曜日」の読み方はどれですか。',s:'Chọn cách đọc đúng.',a:['どようび','にちようび','げつようび','きんようび'],c:0,x:'土曜日 đọc là どようび, nghĩa là thứ bảy.'},
+ {lesson:28,q:'「体育館」は何ですか。',s:'Chọn nghĩa đúng.',a:['nhà thi đấu thể thao','nhà bếp','tiệm làm tóc','giá sách'],c:0,x:'体育館（たいいくかん） nghĩa là nhà thi đấu/nhà thể chất.'},
+ {lesson:28,q:'「無料」の意味はどれですか。',s:'Chọn nghĩa đúng.',a:['miễn phí','giá cao','tiền thưởng','thường thì'],c:0,x:'無料（むりょう） nghĩa là miễn phí.'},
+ {lesson:28,q:'イベントについての「お知らせ」は gì?',s:'Chọn nghĩa đúng.',a:['thông báo','hội thoại','kinh nghiệm','phong cảnh'],c:0,x:'お知らせ（おしらせ） nghĩa là thông báo.'},
+ {lesson:28,q:'イベントに友達を（　　　）。',s:'Chọn từ “mời/rủ”.',a:['誘います','参加します','通います','売れます'],c:0,x:'誘います là mời/rủ ai đó; người được mời thường đi với を.'}
+];
+questions.push(...extraQuestions);
+
+let activeLesson=26;
+let learned = new Set(JSON.parse(localStorage.getItem('n4_b26_learned')||'[]'));
+let correctTotal = Number(localStorage.getItem('n4_b26_correct')||0);
+let currentFlash = 0, revealed = false, currentFilter='Tất cả', currentQ=0, selectedAnswer=null, checked=false, quizCorrect=0, quizAnswered=0, guideVisible=true;
+let currentKanji=0,selfTest=false;
+const $=id=>document.getElementById(id);
+const activeVocab=()=>vocab.filter(v=>v.lesson===activeLesson);
+const activePatterns=()=>patterns.filter(v=>v.lesson===activeLesson);
+const activeKanji=()=>kanji.filter(v=>v[4]===activeLesson);
+const activeQuestions=()=>questions.filter(v=>v.lesson===activeLesson);
+function saveProgress(){localStorage.setItem('n4_b26_learned',JSON.stringify([...learned]));localStorage.setItem('n4_b26_correct',String(correctTotal));updateStats()}
+function updateStats(){const vv=activeVocab(),kk=activeKanji();$('stat-vocab').textContent=vv.length;$('stat-learned').textContent=vv.filter(v=>learned.has(vocab.indexOf(v))).length;$('stat-kanji').textContent=kk.length;$('stat-correct').textContent=correctTotal;}
+function updateLessonLabels(){
+ const label=`JLPT N4 · Bài ${activeLesson}`;
+ $('crumb-lesson').textContent=label;
+ $('home-hero-tag').textContent=`JLPT N4 · BÀI ${activeLesson}`;
+ $('home-roadmap-title').textContent=`Lộ trình học Bài ${activeLesson}`;
+ $('vocab-eyebrow').textContent=`BÀI ${activeLesson} / TỪ VỰNG`;
+ $('patterns-eyebrow').textContent=`BÀI ${activeLesson} / CÁCH KẾT HỢP`;
+ $('quiz-eyebrow').textContent=`BÀI ${activeLesson} / KIỂM TRA`;
+ $('kanji-eyebrow').textContent=`BÀI ${activeLesson} / CHỮ HÁN`;
+ $('footer-note').textContent=`JLPT N4 · Bộ học cá nhân Bài 26–28 · Đang xem Bài ${activeLesson}. Tiến độ được lưu trên trình duyệt hiện tại.`;
+ document.querySelectorAll('[data-lesson]').forEach(b=>b.classList.toggle('active',Number(b.dataset.lesson)===activeLesson));
+ $('lesson-scope-note').innerHTML=`<b>Phạm vi Bài ${activeLesson}:</b> Nội dung từ vựng được nhập từ ảnh sách đã gửi, gồm các phần Từ vựng, Hội thoại và Đọc hiểu. Mục “Cấu trúc & cụm từ” hệ thống hóa các cách kết hợp có dấu ～, trợ từ và ví dụ dựa trên phần ghi trong ảnh; đây không phải trang ngữ pháp riêng.`;
+}
+function showPage(name){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+name));document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===name));window.scrollTo({top:0,behavior:'smooth'});if(name==='kanji')resizeCanvas()}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function renderFilters(){
+ const categories=['Tất cả',...new Set(activeVocab().map(v=>v.cat))];
+ $('vocab-filters').innerHTML=categories.map(c=>`<button class="filter ${c==='Tất cả'?'active':''}" data-filter="${c}">${c}</button>`).join('');
+ document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{currentFilter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));renderVocab()}));
+}
+function renderVocab(){
+ let s=$('vocab-search').value.trim().toLowerCase();
+ let list=activeVocab().map(v=>({...v,i:vocab.indexOf(v)})).filter(v=>(currentFilter==='Tất cả'||v.cat===currentFilter)&&[v.jp,v.r,v.m,v.note||''].join(' ').toLowerCase().includes(s));
+ $('vocab-grid').innerHTML=list.length?list.map(v=>`<div class="vocab"><div><div class="jp">${v.jp}</div><div class="reading">${v.r}</div><div class="meaning">${v.m}${v.note?` <span style="color:#8a989f">· ${v.note}</span>`:''}</div></div><div style="display:grid;justify-items:end;gap:7px"><span class="tag">${v.cat}</span><button class="star ${learned.has(v.i)?'done':''}" title="Đánh dấu đã học" onclick="toggleLearned(${v.i})">${learned.has(v.i)?'★':'☆'}</button></div></div>`).join(''):'<div class="empty">Không tìm thấy từ phù hợp.</div>';
+}
+function toggleLearned(i){learned.has(i)?learned.delete(i):learned.add(i);saveProgress();renderVocab()}
+$('vocab-search').addEventListener('input',renderVocab);
+function setFlash(){let items=activeVocab();if(!items.length)return;currentFlash=(currentFlash+items.length)%items.length;let v=items[currentFlash];$('flash-jp').textContent=v.jp;$('flash-reading').textContent=v.r;$('flash-meaning').textContent=revealed?v.m:'Chạm “Hiện nghĩa” để tự kiểm tra';$('flash-hint').textContent=revealed?(v.note||v.cat):'Nghĩa tiếng Việt đang được ẩn';$('flash-counter').textContent=`Thẻ ${currentFlash+1} / ${items.length}`;$('flash-progress').style.width=((currentFlash+1)/items.length*100)+'%';$('flash-reveal').textContent=revealed?'Ẩn nghĩa':'Hiện nghĩa'}
+$('flash-prev').onclick=()=>{currentFlash=(currentFlash-1+activeVocab().length)%activeVocab().length;revealed=false;setFlash()};$('flash-next').onclick=()=>{currentFlash=(currentFlash+1)%activeVocab().length;revealed=false;setFlash()};$('flash-reveal').onclick=()=>{revealed=!revealed;setFlash()};
+function renderPatterns(){$('pattern-grid').innerHTML=activePatterns().map((p,i)=>`<div class="pattern"><div class="eyebrow">MẪU ${String(i+1).padStart(2,'0')}</div><div class="formula">${p.f}</div><p><b>${p.v}</b></p><div class="example"><b>${p.e}</b><br>${p.t}</div><p style="font-size:11px;color:#8a989f;margin-top:9px">${p.n}</p></div>`).join('')||'<div class="empty">Chưa có cấu trúc cho bài này.</div>'}
+function renderQuestion(){let qs=activeQuestions();if(!qs.length)return;currentQ=Math.min(currentQ,qs.length-1);let q=qs[currentQ];selectedAnswer=null;checked=false;$('q-number').textContent=`CÂU ${currentQ+1} / ${qs.length}`;$('q-category').textContent='TỪ VỰNG & CÁCH DÙNG';$('question-text').textContent=q.q;$('question-sub').textContent=q.s;$('quiz-progress').style.width=(currentQ/qs.length*100)+'%';$('answers').innerHTML=q.a.map((a,i)=>`<button class="answer" data-answer="${i}"><span class="letter">${'ABCD'[i]}</span><span>${a}</span></button>`).join('');document.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{if(checked)return;selectedAnswer=Number(b.dataset.answer);document.querySelectorAll('[data-answer]').forEach(x=>x.classList.toggle('selected',x===b))});$('feedback').className='feedback';$('feedback').textContent='';$('quiz-check').style.display='inline-block';$('quiz-next').style.display='none';$('quiz-next').textContent=currentQ===qs.length-1?'Xem kết quả':'Câu tiếp theo →';updateQuizSide()}
+function updateQuizSide(){let total=activeQuestions().length;$('quiz-score').textContent=`${quizCorrect} / ${quizAnswered}`;$('quiz-done').textContent=Math.round(quizAnswered/Math.max(1,total)*100)+'%';$('quiz-done-label').textContent=quizAnswered?`Đã trả lời ${quizAnswered} / ${total} câu`:'Chưa hoàn thành câu nào'}
+$('quiz-check').onclick=()=>{if(selectedAnswer===null){$('feedback').className='feedback show no';$('feedback').textContent='Hãy chọn một đáp án trước khi kiểm tra.';return}if(checked)return;checked=true;let q=activeQuestions()[currentQ],ok=selectedAnswer===q.c;quizAnswered++;if(ok){quizCorrect++;correctTotal++;localStorage.setItem('n4_b26_correct',String(correctTotal))}document.querySelectorAll('[data-answer]').forEach((b,i)=>{if(i===q.c)b.classList.add('correct');else if(i===selectedAnswer)b.classList.add('wrong')});$('feedback').className='feedback show '+(ok?'ok':'no');$('feedback').innerHTML=`<b>${ok?'Chính xác!':'Chưa đúng.'}</b> ${q.x}`;$('quiz-check').style.display='none';$('quiz-next').style.display='inline-block';updateQuizSide();updateStats()};
+$('quiz-next').onclick=()=>{let qs=activeQuestions();if(currentQ===qs.length-1){$('question-text').textContent=`Bạn hoàn thành đề Bài ${activeLesson}: ${quizCorrect} / ${qs.length} câu đúng.`;$('question-sub').textContent='Bấm “Làm lại từ đầu” để luyện lại toàn bộ câu hỏi.';$('answers').innerHTML='';$('feedback').className='feedback show '+(quizCorrect>=Math.ceil(qs.length*0.65)?'ok':'no');$('feedback').textContent=quizCorrect>=Math.ceil(qs.length*0.65)?'Làm tốt lắm! Hãy ôn lại các câu sai để chắc từ hơn.':'Hãy quay lại phần Từ vựng và Cấu trúc rồi thử lại nhé.';$('quiz-next').style.display='none';$('quiz-check').style.display='none';$('quiz-progress').style.width='100%';return}currentQ++;renderQuestion()};
+$('quiz-restart').onclick=()=>{currentQ=0;quizCorrect=0;quizAnswered=0;renderQuestion()};
+// Kanji practice
+const canvas=$('write-canvas'),ctx=canvas.getContext('2d');let drawing=false,lastPoint=null,strokes=[];
+function drawGrid(){let chars=activeKanji();if(!chars.length)return;ctx.clearRect(0,0,canvas.width,canvas.height);ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.strokeStyle='#e8eded';ctx.lineWidth=2;ctx.setLineDash([7,7]);ctx.beginPath();ctx.moveTo(250,0);ctx.lineTo(250,500);ctx.moveTo(0,250);ctx.lineTo(500,250);ctx.stroke();ctx.setLineDash([]);ctx.strokeStyle='#f1d5d5';ctx.lineWidth=1;ctx.strokeRect(2,2,496,496);if(guideVisible&&!selfTest){ctx.fillStyle='rgba(105,132,142,.17)';ctx.font='330px "Yu Gothic","Meiryo",serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(chars[currentKanji][0],250,263)}strokes.forEach(points=>{if(points.length<2)return;ctx.beginPath();ctx.strokeStyle='#163846';ctx.lineWidth=15;ctx.lineCap='round';ctx.lineJoin='round';ctx.moveTo(points[0].x,points[0].y);for(let i=1;i<points.length;i++)ctx.lineTo(points[i].x,points[i].y);ctx.stroke()})}
+function resizeCanvas(){drawGrid()}
+function renderKanji(){let items=activeKanji();if(!items.length)return;currentKanji=(currentKanji+items.length)%items.length;let k=items[currentKanji];$('kanji-selected').textContent=selfTest?'？':k[0];$('kanji-reading').textContent=k[1];$('kanji-word').textContent=k[2];$('kanji-meaning').textContent=k[3];$('kanji-example').textContent=selfTest?'？':k[0];$('kanji-example-reading').textContent=selfTest?'Hãy viết chữ Hán từ gợi ý bên trái':k[2]+' · '+k[1];$('self-test').textContent=selfTest?'Hiện đáp án mẫu':'Che chữ để tự nhớ';document.querySelectorAll('.kanji-chip').forEach((b,i)=>b.classList.toggle('active',i===currentKanji));drawGrid()}
+function buildKanjiList(){let items=activeKanji();$('kanji-list').innerHTML=items.map((k,i)=>`<button class="kanji-chip ${i===currentKanji?'active':''}" data-kanji="${i}" title="${k[2]} · ${k[3]}">${k[0]}</button>`).join('');document.querySelectorAll('[data-kanji]').forEach(b=>b.onclick=()=>{currentKanji=Number(b.dataset.kanji);strokes=[];renderKanji()})}
+function pointerPos(e){let r=canvas.getBoundingClientRect();return{x:(e.clientX-r.left)*canvas.width/r.width,y:(e.clientY-r.top)*canvas.height/r.height}}
+canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);lastPoint=pointerPos(e);strokes.push([lastPoint]);drawGrid()});canvas.addEventListener('pointermove',e=>{if(!drawing)return;let p=pointerPos(e);strokes[strokes.length-1].push(p);lastPoint=p;drawGrid()});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>canvas.addEventListener(ev,()=>{drawing=false;lastPoint=null}));
+$('clear-canvas').onclick=()=>{strokes=[];drawGrid()};$('show-guide').onclick=()=>{guideVisible=!guideVisible;drawGrid()};$('self-test').onclick=()=>{selfTest=!selfTest;guideVisible=!selfTest;renderKanji()};$('next-kanji').onclick=()=>{currentKanji=(currentKanji+1)%activeKanji().length;strokes=[];selfTest=false;guideVisible=true;renderKanji()};
+function setLesson(lesson){activeLesson=Number(lesson);currentFlash=0;revealed=false;currentFilter='Tất cả';currentQ=0;selectedAnswer=null;checked=false;quizCorrect=0;quizAnswered=0;currentKanji=0;selfTest=false;guideVisible=true;strokes=[];updateLessonLabels();renderFilters();renderVocab();setFlash();renderPatterns();buildKanjiList();renderKanji();renderQuestion();updateStats()}
+document.querySelectorAll('[data-lesson]').forEach(b=>b.addEventListener('click',()=>setLesson(b.dataset.lesson)));
+// Initial render
+updateLessonLabels();renderFilters();renderVocab();setFlash();renderPatterns();buildKanjiList();renderKanji();renderQuestion();updateStats();
+</script>
+</body>
+</html>
